@@ -56,10 +56,19 @@ body {
 }
 
 .caption-1 {
-    font-size:20px;
+    font-size:30px;
     color:rgb(48, 203, 255)
 }
 
+.caption {
+    margin:auto;
+    border:1px solid aliceblue;
+    width:400px;
+    border-radius:15px;
+    backdrop-filter:blur(15px);
+    background:rgba(255, 255, 255, 0.10);
+
+}
 .caption-2 {
     font-size:18px;
 }
@@ -69,8 +78,9 @@ body {
 }
 
 .caption-4 {
-    font-size:14px;
+    font-size:16px;
     color:red;
+    font-weight:bold;
 }
 
 /* === SLIDER BERANDA === */
