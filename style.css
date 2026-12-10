@@ -19,7 +19,8 @@ body {
 .beranda-upah, 
 .beranda-tur, 
 .beranda-update, 
-.beranda-testi {
+.beranda-testi,
+.beranda-starlight {
     background-image: url("img/background.jpg");
     background-repeat: no-repeat;
     background-position: center;
