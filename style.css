@@ -774,6 +774,31 @@ footer {
     color: springgreen;
     text-align:center;
 }
+
+/* === Testi Starlight === */
+.katalog-starlight {
+    display: block;
+    width: 70%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 15px;
+    margin-top:20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.starlight-testi {
+    border:1px solid aliceblue;
+    border-radius:15px;
+    margin-top:15px;
+    background:rgba(255, 255, 255, 0.15);
+    width:75%;
+    margin-bottom:15px;
+    margin-left:auto;
+    margin-right:auto;
+    border:1px solid aliceblue;
+    backdrop-filter: blur(15px);
+}
+
 /* === Animasi Beranda === */
 @keyframes muncul {
     from {
