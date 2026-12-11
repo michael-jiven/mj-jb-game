@@ -21,7 +21,7 @@ body {
 .beranda-update, 
 .beranda-testi,
 .beranda-starlight {
-    background-image: url("img/background.jpg");
+    background-image: url("img/background2.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -35,7 +35,7 @@ body {
     position:fixed;
     inset:0;
     z-index:-1;
-    background-image:url("img/background.jpg");
+    background-image:url("img/background2.jpg");
     background-size:cover;
     background-position:center;
 }
@@ -58,7 +58,7 @@ body {
 
 .caption-1 {
     font-size:30px;
-    color:rgb(48, 203, 255)
+    color:rgb(0, 6, 8)
 }
 
 .caption {
