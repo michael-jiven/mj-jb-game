@@ -264,6 +264,15 @@ a:hover {
     padding:20px;
     margin-top:10px;
 }
+
+.link-stok-sold{
+    font-size: 15px;
+    margin:auto;
+    text-align:center;
+    color:white;
+    padding:20px;
+    margin-top:10px;
+}
 /* === KATALOG === */
 .katalog {
     display: flex;
